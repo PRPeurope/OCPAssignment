@@ -9,6 +9,6 @@ public class UnitTest1
     public void BaseTest()
     {
         Customer c = new ("je moeder","Fake");
-        Assert.Equal(c.Name,"je moeder");
+        Assert.Equal("je moeder",c.Name);
     }
 }
