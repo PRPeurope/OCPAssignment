@@ -15,11 +15,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\OCPAssignment\OCPAssignment.csproj" />
+      <ProjectReference Include="../OCPAssignment/OCPAssignment.csproj" />
   </ItemGroup>
  
-  <PropertyGroup>
-    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>    
-  </PropertyGroup>
 </Project>
