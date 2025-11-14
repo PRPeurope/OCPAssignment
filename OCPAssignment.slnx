@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OCPAssignment.csproj" />
+  <Project Path="OCPTests/OCPTests.csproj" />
+</Solution>
