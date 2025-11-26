@@ -15,14 +15,14 @@ public class UnitTest1
     [Fact]
     public void Test_Discount_Regular()
     {
-        Customer c = new ("Jake", "Regular");
+        Regular c = new ("Jake");
         Assert.Equal(0.05,c.CalculateDiscount());
     }
 
     [Fact]
     public void Test_MembershipCost_Regular()
     {
-        Customer c = new ("Jake", "Regular");
+        Regular c = new ("Jake");
         Assert.Equal(2400,c.CalculateMembership(6));
         Assert.Equal(4800,c.CalculateMembership(12));
         Assert.Equal(7200,c.CalculateMembership(18));
