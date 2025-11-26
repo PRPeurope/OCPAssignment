@@ -48,7 +48,7 @@ public class UnitTest1
     public void Test_Discount_VIP()
     {
         Customer c = new ("Jake");
-        Assert.Equal(0.20,c.CalculateDiscount(c));
+        Assert.Equal(0.20,c.CalculateDiscount());
     }
 
     [Fact]
