@@ -8,30 +8,26 @@ namespace Program
         {
             var customers = new List<Customer>
             {
-                new Customer("Alice", "Regular"),
-                new Customer("Bob", "Premium"),
-                new Customer("Cathy", "VIP")
+                new Regular("Alice"),
+                new Premium("Bob"),
+                new VIP("Cathy")
             };
-
-            var discountCalculator = new DiscountCalculator();
 
             foreach (var c in customers)
             {
-                double discount = discountCalculator.CalculateDiscount(c);
+                double discount = c.CalculateDiscount();
                 Console.WriteLine($"{c.Name} ({c.MembershipType}) gets {discount * 100}% discount.");
             }
 
-            var membershipCalculator = new MembershipCostCalculator();
-
             foreach (var c in customers)
             {
-                double membershipCost = membershipCalculator.CalculateMembership(c, 12);
+                double membershipCost = c.CalculateMembership(12);
                 Console.WriteLine($"{c.Name} ({c.MembershipType}) for 12 months costs {membershipCost}.");
 
-                membershipCost = membershipCalculator.CalculateMembership(c, 18);
+                membershipCost = c.CalculateMembership(18);
                 Console.WriteLine($"{c.Name} ({c.MembershipType}) for 18 months costs {membershipCost}.");
 
-                membershipCost = membershipCalculator.CalculateMembership(c, 24);
+                membershipCost = c.CalculateMembership(24);
                 Console.WriteLine($"{c.Name} ({c.MembershipType}) for 24 months costs {membershipCost}.");
             }
         }
