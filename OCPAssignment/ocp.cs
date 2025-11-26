@@ -32,4 +32,22 @@ namespace OCPExample
 
     }
 
+    public class Premium : Customer
+    {
+        public Premium(string name)
+        {
+            this.Name = name;
+            this.MembershipType = "Premium";
+        }
+        public override double CalculateDiscount()
+            {
+            return 0.10;
+            }
+
+        public override double CalculateMembership(int months)
+            {
+                return months < 12 ? 600 * months : (500 * months) + 200;
+            }
+    }
+
 }
