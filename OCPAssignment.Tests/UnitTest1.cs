@@ -6,9 +6,10 @@ namespace OCPTests;
 public class UnitTest1
 {
     [Fact]
-    public void BaseTest()
+    public void Test_Customer_Name()
     {
-        Customer c = new ("je moeder","Fake");
-        Assert.Equal("je moeder",c.Name);
+        Customer c = new ("Jake","Fake");
+        Assert.Equal("Jake",c.Name);
     }
+
 }
