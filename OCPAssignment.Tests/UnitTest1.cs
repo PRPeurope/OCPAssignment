@@ -47,14 +47,14 @@ public class UnitTest1
     [Fact]
     public void Test_Discount_VIP()
     {
-        Customer c = new ("Jake");
+        VIP c = new ("Jake");
         Assert.Equal(0.20,c.CalculateDiscount());
     }
 
     [Fact]
     public void Test_MembershipCost_VIP()
     {
-        Customer c = new ("Jake");
+        VIP c = new ("Jake");
         Assert.Equal(5400,c.CalculateMembership(6));
         Assert.Equal(10800,c.CalculateMembership(12));
         Assert.Equal(10200,c.CalculateMembership(18));
