@@ -12,4 +12,11 @@ public class UnitTest1
         Assert.Equal("Jake",c.Name);
     }
 
+    [Fact]
+    public void Test_Discount_Default()
+    {
+        Customer c = new ("Jake", "Fake");
+        DiscountCalculator discount = new();
+        Assert.Equal(0.00,discount.CalculateDiscount(c));
+    }
 }
