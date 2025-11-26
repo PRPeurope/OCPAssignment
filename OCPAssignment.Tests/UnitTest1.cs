@@ -31,19 +31,17 @@ public class UnitTest1
     [Fact]
     public void Test_Discount_Premium()
     {
-        Customer c = new ("Jake", "Premium");
-        DiscountCalculator discount = new();
-        Assert.Equal(0.10,discount.CalculateDiscount(c));
+        Premium c = new ("Jake");
+        Assert.Equal(0.10,c.CalculateDiscount());
     }
 
     [Fact]
     public void Test_MembershipCost_Premium()
     {
-        Customer c = new ("Jake", "Premium");
-        MembershipCostCalculator membershipCost = new();
-        Assert.Equal(3600,membershipCost.CalculateMembership(c,6));
-        Assert.Equal(6200,membershipCost.CalculateMembership(c,12));
-        Assert.Equal(9200,membershipCost.CalculateMembership(c,18));
+        Premium c = new ("Jake");
+        Assert.Equal(3600,c.CalculateMembership(6));
+        Assert.Equal(6200,c.CalculateMembership(12));
+        Assert.Equal(9200,c.CalculateMembership(18));
     }
 
     [Fact]
