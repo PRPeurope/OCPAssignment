@@ -16,18 +16,16 @@ public class UnitTest1
     public void Test_Discount_Regular()
     {
         Customer c = new ("Jake", "Regular");
-        DiscountCalculator discount = new();
-        Assert.Equal(0.05,discount.CalculateDiscount(c));
+        Assert.Equal(0.05,c.CalculateDiscount());
     }
 
     [Fact]
     public void Test_MembershipCost_Regular()
     {
         Customer c = new ("Jake", "Regular");
-        MembershipCostCalculator membershipCost = new();
-        Assert.Equal(2400,membershipCost.CalculateMembership(c,6));
-        Assert.Equal(4800,membershipCost.CalculateMembership(c,12));
-        Assert.Equal(7200,membershipCost.CalculateMembership(c,18));
+        Assert.Equal(2400,c.CalculateMembership(6));
+        Assert.Equal(4800,c.CalculateMembership(12));
+        Assert.Equal(7200,c.CalculateMembership(18));
     }
 
     [Fact]
