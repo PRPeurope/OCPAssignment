@@ -50,4 +50,21 @@ namespace OCPExample
             }
     }
 
+    public class VIP : Customer
+    {
+        public VIP(string name)
+        {
+            this.Name = name;
+            this.MembershipType = "VIP";
+        }
+        public override double CalculateDiscount()
+        {
+            return 0.20;
+        }
+
+        public override double CalculateMembership(int months)
+        {
+            return months < 18 ? 900 * months : (550 * months) + 300;
+        }
+    }
 }
