@@ -3,16 +3,14 @@ using System.Collections.Generic;
 
 namespace OCPExample
 {
-    public class Customer
+
+    public abstract class Customer
     {
         public string Name { get; set; }
         public string MembershipType { get; set; }
 
-        public Customer(string name, string membershipType)
-        {
-            Name = name;
-            MembershipType = membershipType;
-        }
+        public abstract double CalculateDiscount();
+        public abstract double CalculateMembership(int months);
     }
 
     public class DiscountCalculator
