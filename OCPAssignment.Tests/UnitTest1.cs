@@ -14,7 +14,7 @@ public class UnitTest1
     }
 
     [Fact]
-    public void Test_New_Regular()
+    public void Test_New_Premium()
     {
         Premium c = new ("Jake");
         Assert.Equal("Jake",c.Name);
