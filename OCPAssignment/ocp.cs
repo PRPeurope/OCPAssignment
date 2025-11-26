@@ -13,4 +13,23 @@ namespace OCPExample
         public abstract double CalculateMembership(int months);
     }
 
+    public class Regular : Customer
+    {
+        public Regular(string name)
+        {
+            this.Name = name;
+            this.MembershipType = "Regular";
+        }
+        public override double CalculateDiscount()
+        {
+            return 0.05;
+        }
+
+        public override double CalculateMembership(int months)
+        {
+            return 400 * months;
+        }
+
+    }
+
 }
