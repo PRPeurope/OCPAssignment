@@ -74,4 +74,13 @@ public class UnitTest1
         Assert.Equal(0.20,discount.CalculateDiscount(c));
     }
 
+    [Fact]
+    public void Test_MembershipCost_VIP()
+    {
+        Customer c = new ("Jake", "VIP");
+        MembershipCostCalculator membershipCost = new();
+        Assert.Equal(5400,membershipCost.CalculateMembership(c,6));
+        Assert.Equal(10800,membershipCost.CalculateMembership(c,12));
+        Assert.Equal(10200,membershipCost.CalculateMembership(c,18));
+    }
 }
