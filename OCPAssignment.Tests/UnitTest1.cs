@@ -6,10 +6,27 @@ namespace OCPTests;
 public class UnitTest1
 {
     [Fact]
-    public void Test_Customer_Name()
+    public void Test_New_Regular()
     {
-        Customer c = new ("Jake","Fake");
+        Regular c = new ("Jake");
         Assert.Equal("Jake",c.Name);
+        Assert.Equal("Regular",c.MembershipType);
+    }
+
+    [Fact]
+    public void Test_New_Regular()
+    {
+        Premium c = new ("Jake");
+        Assert.Equal("Jake",c.Name);
+        Assert.Equal("Premium",c.MembershipType);
+    }
+    
+    [Fact]
+    public void Test_New_VIP()
+    {
+        VIP c = new ("Jake");
+        Assert.Equal("Jake",c.Name);
+        Assert.Equal("VIP",c.MembershipType);
     }
 
     [Fact]
